@@ -1,0 +1,173 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Lab Submission - Hotel Booking Application Using Flutter</title>
+<style>
+  @page { size: A4; margin: 18mm 18mm 16mm 18mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Times New Roman", Times, serif; color: #111; font-size: 11pt; margin: 0; }
+  .page { page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+
+  /* ---------- Cover sheet ---------- */
+  .head { display: flex; align-items: flex-end; justify-content: space-between;
+          border-bottom: 3px solid #c8c8c8; padding-bottom: 6px; margin-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .uni { font-family: Arial, sans-serif; line-height: 1.05; }
+  .uni .big { font-size: 30pt; font-weight: 900; color: #23408e; letter-spacing: 1px; }
+  .uni .small { font-size: 6.5pt; color: #23408e; letter-spacing: .3px; }
+  .vbar { width: 2px; height: 52px; background: #111; margin: 0 6px; }
+  .fac { font-family: Arial, sans-serif; font-weight: 700; font-size: 8.5pt; color: #23408e; line-height: 1.2; }
+  .title-r { font-size: 15pt; font-weight: 700; color: #777; }
+  .bar { background: #d2d2d2; font-weight: 700; font-size: 13pt; padding: 5px 8px; margin: 14px 0 8px; }
+  table.det { width: 100%; border-collapse: separate; border-spacing: 4px; font-size: 11pt; }
+  table.det td { padding: 4px 6px; }
+  table.det td.v { background: #f1f1f1; }
+  p.just { text-align: justify; font-size: 10pt; line-height: 1.35; }
+  .box { border: 1px solid #111; padding: 4px 6px; font-size: 9pt; line-height: 1.3; text-align: justify; }
+  .box p { margin: 6px 0; }
+  table.sig { width: 100%; border-collapse: separate; border-spacing: 4px; margin-top: 8px; }
+  table.sig th { background: #d2d2d2; padding: 6px; font-size: 10.5pt; }
+  table.sig td { background: #f1f1f1; padding: 22px 8px; font-size: 10pt; }
+  table.sig td.n { background: none; width: 20px; }
+  h3 { margin: 14px 0 2px; font-size: 13pt; }
+
+  /* ---------- Report pages ---------- */
+  .rep { font-family: "Segoe UI", Arial, sans-serif; }
+  .rep h1 { font-size: 20pt; margin: 0 0 4px; color: #8e1b20; }
+  .rep h2 { font-size: 13.5pt; margin: 22px 0 8px; color: #1f1a24; border-left: 5px solid #c1272d; padding-left: 8px; }
+  .info { width: 100%; border-collapse: collapse; font-size: 11pt; }
+  .info td { border: 1px solid #ddd; padding: 7px 10px; }
+  .info td:first-child { width: 34%; background: #fbf6ee; font-weight: 600; }
+  .link { font-size: 12pt; word-break: break-all; }
+  .link a { color: #1a56c4; }
+  .widgets { width: 100%; border-collapse: collapse; font-size: 10pt; }
+  .widgets th, .widgets td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+  .widgets th { background: #c1272d; color: #fff; }
+  .shots { display: flex; gap: 10mm; justify-content: center; align-items: flex-start; }
+  figure { margin: 0; text-align: center; }
+  figure img { border: 1px solid #cfcfcf; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+  figcaption { font-size: 10pt; margin-top: 6px; }
+  figcaption b { color: #8e1b20; }
+  .note { font-size: 9.5pt; color: #555; }
+</style>
+</head>
+<body>
+
+<!-- ===================== PAGE 1: COVER SHEET ===================== -->
+<div class="page">
+  <div class="head">
+    <div class="brand">
+      <div class="uni">
+        <div class="big">UNIMAS</div>
+        <div class="small">UNIVERSITI MALAYSIA SARAWAK</div>
+      </div>
+      <div class="vbar"></div>
+      <div class="fac">FACULTY OF<br>COMPUTER SCIENCE &amp;<br>INFORMATION TECHNOLOGY</div>
+    </div>
+    <div class="title-r">Assessment Cover Sheet</div>
+  </div>
+
+  <div class="bar">ASSESSMENT DETAILS</div>
+  <table class="det">
+    <tr><td style="width:22%">Course Code</td><td class="v" style="width:18%">TMA3084</td>
+        <td style="width:16%">Course Name</td><td class="v" colspan="2">Software Engineering Lab</td></tr>
+    <tr><td>Lecture Group</td><td class="v">G_02</td>
+        <td colspan="2">Assignment/Project Group No.</td><td class="v">T_05</td></tr>
+    <tr><td>Assignment/Project Title</td><td class="v" colspan="4">Hotel Booking Application Using Flutter</td></tr>
+    <tr><td>Due Date</td><td class="v">&nbsp;</td>
+        <td colspan="2" style="text-align:right">Date Submitted</td><td class="v">1 December 2026</td></tr>
+  </table>
+
+  <p class="just">This cover sheet must be completed, signed and firmly attached to the front of the submission. All work must be submitted by
+  the due date. If an extension of work is granted, an assignment extension acknowledgement slip must be signed by the
+  lecturer/tutor and attached to assignment. Please note that is your responsibility to retain copies of your assignment.</p>
+
+  <div class="box">
+    <p style="margin-top:0">Please note that is your responsibility to retain copies of your assignment/project.<br>
+    <b><i>Plagiarism and Collusion are methods of cheating that falls under Peraturan Akademik University Malaysia Sarawak para 11: Etika Akademik</i></b></p>
+    <p><b>Plagiarism</b><br>Plagiarism is the presentation of work which has been copied in whole or part from another person's work, or from any other source such as
+    the internet, published books or periodicals without acknowledgement given in the text.</p>
+    <p><b>Collusion</b><br>Collusion is the presentation of work that is the result in whole or in part of unauthorized collaboration with another or persons.</p>
+    <p style="margin-bottom:0">Where there are reasonable grounds for believing that cheating has occurred, the only action that may be taken when plagiarism or collusion
+    is detected is for the staff member not to mark the item of work and to report or refer the matter to the Dean. This may result in work being
+    disallowed and given a fail grade or if the circumstances warrant, the matter may be referred to a Committee of inquiry for investigation.
+    Such investigation may result in the matter being referred to the University Discipline Committee, which has the power to exclude a student.</p>
+  </div>
+
+  <div class="bar" style="margin-top:22px">STUDENT(S) DETAILS &amp; DECLARATION</div>
+  <p class="just">I/We declare that this assessment item is my own work. I/We have not copied from any other students' work or from any other
+  sources except where due reference or acknowledgement is made explicitly in the text, nor has any part been written for me by
+  another person.</p>
+  <h3>Student signature(s)</h3>
+  <div style="font-size:10pt">I/we declare that I/we have read and understood the declaration.</div>
+  <table class="sig">
+    <tr><th colspan="2" style="width:58%">Student Name(s)</th><th style="width:14%">Matric No.</th><th>Signature(s)</th></tr>
+    <tr><td class="n">1.</td><td>SYAZWAN BIN SALLEH</td><td style="text-align:center">102208</td><td></td></tr>
+  </table>
+</div>
+
+<!-- ===================== PAGE 2: INFO + GITHUB ===================== -->
+<div class="page rep">
+  <h2 style="margin-top:0">Student Information</h2>
+  <table class="info">
+    <tr><td>Student Name</td><td>Syazwan Bin Salleh</td></tr>
+    <tr><td>Student ID</td><td>102208</td></tr>
+    <tr><td>Course / Subject</td><td>TMA3084 Software Engineering Lab</td></tr>
+    <tr><td>Group</td><td>G_02 / T_05</td></tr>
+  </table>
+
+  <h2>Project Title</h2>
+  <h1>Hotel Booking Application Using Flutter</h1>
+  <div style="font-size:11pt;color:#555">“Sakura Stay”: a Japan-themed booking app for the fictional <b>Sakura Ryokan Kyoto (桜旅館)</b></div>
+
+  <h2>GitHub Repository Link</h2>
+  <div class="link"><a href="{{REPO_URL}}">{{REPO_URL}}</a></div>
+
+  <h2>Design Theme</h2>
+  <p style="font-size:10.5pt;line-height:1.5;text-align:justify">The app uses a traditional Japanese <i>ryokan</i> (inn) theme.
+  The colour palette is beni crimson (torii red), sumi ink, sakura pink, washi-paper cream and ai indigo, and it is
+  applied the same way on every page. The illustrations (Mt. Fuji, a torii gate, tatami rooms with shoji screens,
+  a private onsen) were drawn for this project. The dashboard header uses the traditional <i>seigaiha</i> wave pattern, drawn with a Flutter
+  <code>CustomPainter</code>. Japanese greetings (<i>Yōkoso</i>, <i>Okaeri nasai</i>, <i>Konnichiwa</i>) and room names
+  (Sakura-no-ma, Yu-no-ma, Fuji-no-ma) add to the theme.</p>
+
+  <h2>Required Flutter Widgets</h2>
+  <table class="widgets">
+    <tr><th style="width:24%">Widget</th><th style="width:22%">Page</th><th>Usage</th></tr>
+    <tr><td>Date Picker</td><td>Dashboard</td><td><code>showDatePicker</code> opens from the Check-in / Check-out tiles; the number of nights updates automatically.</td></tr>
+    <tr><td>Slider</td><td>Room List</td><td>“Max price per night” (¥5,000 – ¥80,000) filters the room list.</td></tr>
+    <tr><td>Checkbox</td><td>Room List</td><td>Additional facilities: Wi-Fi, Kaiseki Breakfast, Parking, Onsen / Pool, Kimono Rental.</td></tr>
+    <tr><td>Radio Button</td><td>Room List</td><td>Room type: All, Washitsu, Wa-Yo Hybrid, Onsen Suite, Capsule Pod.</td></tr>
+    <tr><td>Expansion Panel</td><td>Room List</td><td>Each room card has <i>Room Details</i>, <i>Facilities &amp; Amenities</i> and <i>Description &amp; Policies</i> panels.</td></tr>
+    <tr><td>Others</td><td>All pages</td><td>TextFormField, ElevatedButton, OutlinedButton, Card, Image, GridView, ListView, PageView, AppBar, BottomNavigationBar, Chip, Icon</td></tr>
+  </table>
+</div>
+
+<!-- ===================== PAGE 3: SIGNUP + LOGIN ===================== -->
+<div class="page rep">
+  <h2 style="margin-top:0">Application Screenshots</h2>
+  <div class="shots">
+    <figure><img src="../screenshots/1_signup.png" style="height:200mm"><figcaption><b>Screenshot 1:</b> Signup Page</figcaption></figure>
+    <figure><img src="../screenshots/2_login.png" style="height:177mm"><figcaption><b>Screenshot 2:</b> Login Page</figcaption></figure>
+  </div>
+</div>
+
+<!-- ===================== PAGE 4: DASHBOARD ===================== -->
+<div class="page rep">
+  <div class="shots">
+    <figure><img src="../screenshots/3_dashboard.png" style="height:235mm"><figcaption><b>Screenshot 3:</b> Dashboard Page</figcaption></figure>
+    <figure><img src="../screenshots/3b_datepicker.png" style="height:170mm"><figcaption><b>Screenshot 3 (cont.):</b> Date Picker<br><span class="note">opened from the Check-in tile</span></figcaption></figure>
+  </div>
+</div>
+
+<!-- ===================== PAGE 5: ROOM LIST ===================== -->
+<div class="page rep">
+  <div class="shots">
+    <figure><img src="../screenshots/4_rooms.png" style="height:240mm"><figcaption><b>Screenshot 4:</b> Room List Page: Slider, Radio Buttons, Checkboxes and Expansion Panel</figcaption></figure>
+  </div>
+</div>
+
+</body>
+</html>
